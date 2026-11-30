@@ -24,3 +24,6 @@ while tot <= quant:
     lista.clear()
     tot += 1
 print(f'Os Numeros Sorteados foram {jogos}')
+
+for i, l in enumerate(jogos):
+    print(f'Jogo: {i+1}: {l}')
